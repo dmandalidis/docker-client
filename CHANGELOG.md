@@ -1,5 +1,12 @@
 # Change Log
 
+## 11.0.4 - notable changes
+
+* Bump org.bouncycastle:bcpkix-jdk18on from 1.86 to 1.87
+* Bump org.apache.commons:commons-lang3 from 3.21.0 to 3.22.0
+* Bump ch.qos.logback:logback-classic from 1.6.5 to 1.6.10
+* Bump com.fasterxml.jackson:jackson-bom from 2.22.3 to 2.23.1
+
 ## 11.0.3 - notable changes
 
 * Bump version.jersey from 4.0.2 to 4.0.3
